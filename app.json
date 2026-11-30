@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Sakura Bunny Dates",
+    "slug": "sakura-bunny-dates",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF0F5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rochester.sakurabunnydates"
+    },
+    "android": {
+      "package": "com.rochester.sakurabunnydates"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
